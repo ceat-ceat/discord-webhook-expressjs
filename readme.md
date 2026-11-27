@@ -1,5 +1,8 @@
 # Expressjs Discord Webhook Proxy
 
+> [!WARNING]
+> This webhook proxy is currently as basic as can be. There is a complete absence of ratelimiting and queuing and anti-abuse at this moment as I created this because I needed it immediately. These features may come later if any requests are made for it.
+
 This opens on port `4922`. It supports all methods and Content-Types and is not ratelimited.
 
 ## Prerequisites:
